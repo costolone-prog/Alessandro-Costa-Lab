@@ -1,7 +1,7 @@
 # Costa Lab website
 
 Website of the Molecular Machines Lab (Alessandro Costa), Francis Crick Institute.
-Live at https://alecostalab.net via GitHub Pages.
+Live at https://costolone-prog.github.io/Alessandro-Costa-Lab/ via GitHub Pages.
 
 ## What's where
 
